@@ -1,0 +1,58 @@
+name: chinese-wellness
+version: 1.0.0
+description: |
+  A skill for systematic learning of Chinese traditional exercises (Baduanjin, Tai Chi, 
+  Five Elements Fist, etc.) and Traditional Chinese Medicine (TCM) wellness. Helps users 
+  quickly build structured cognitive frameworks through 10 core concepts, 10 key historical 
+  figures, and major historical events.
+author: StronLing
+email: stronling@gmail.com
+license: MIT
+keywords:
+  - chinese wellness
+  - traditional chinese medicine
+  - tcm
+  - baduanjin
+  - tai chi
+  - taiji
+  - qigong
+  - qi gong
+  - martial arts
+  - wellness
+  - health
+  - meditation
+  - yin yang
+  - five elements
+  - meridians
+  - qi
+repository: https://github.com/StronLing/chinese-wellness
+homepage: https://github.com/StronLing/chinese-wellness
+categories:
+  - education
+  - health
+  - wellness
+  - culture
+languages:
+  - zh
+  - en
+entrypoints:
+  default: SKILL.md
+files:
+  - SKILL.md
+  - README.md
+  - LICENSE
+  - skill.yaml
+capabilities:
+  - web_search
+  - file_read
+examples:
+  - "I want to learn Baduanjin"
+  - "Teach me about Tai Chi"
+  - "What is Traditional Chinese Medicine?"
+  - "Explain Qi and blood in TCM"
+  - "我想学八段锦"
+  - "帮我了解太极拳"
+metadata:
+  created: 2026-03-15
+  updated: 2026-03-15
+  framework_version: "1.0"

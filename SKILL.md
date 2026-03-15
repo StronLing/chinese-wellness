@@ -1,7 +1,17 @@
 ---
 name: chinese-wellness
 description: |
-  中式运动与中医养生领域的系统化学学习技能。帮助用户快速建立对八段锦、太极拳、五行拳等传统运动，以及中医养生理论的核心认知框架。
+  A skill for systematic learning of Chinese traditional exercises (Baduanjin, Tai Chi, 
+  Five Elements Fist, etc.) and Traditional Chinese Medicine (TCM) wellness. Helps users 
+  quickly build structured cognitive frameworks through 10 core concepts, 10 key historical 
+  figures, and major historical events.
+  
+  Trigger phrases: "I want to learn Baduanjin/Tai Chi/TCM", "help me understand Chinese 
+  traditional exercise", "traditional wellness", "Qi Gong", "meridians", "Qi and blood", 
+  "Yin-Yang and Five Elements".
+  
+  中式运动与中医养生领域的系统化学习技能。帮助用户快速建立对八段锦、太极拳、
+  五行拳等传统运动，以及中医养生理论的核心认知框架。
   
   触发场景：
   - 用户说"我想学八段锦/太极拳/五行拳/中医养生"、"帮我了解中式运动"
